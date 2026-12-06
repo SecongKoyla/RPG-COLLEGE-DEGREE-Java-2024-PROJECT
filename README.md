@@ -102,16 +102,22 @@ Navigate the university map, enter available locations, and progress by defeatin
 
 - [Java Development Kit (JDK)](https://www.oracle.com/java/technologies/downloads/) installed on your machine
 
-### Installation
+## 🚀 Installation
+
+### Prerequisites
+
+- [Java Development Kit (JDK)](https://www.oracle.com/java/technologies/downloads/) installed on your machine
+
+### Steps
 
 1. **Clone the repository**
    ```bash
    git clone https://github.com/SecongKoyla/RPG-COLLEGE-DEGREE-Java-2024-PROJECT.git
    ```
 
-2. **Navigate to the project folder**
+2. **Navigate to the source folder**
    ```bash
-   cd https://github.com/SecongKoyla/RPG-COLLEGE-DEGREE-Java-2024-PROJECT.git
+   cd RPG-COLLEGE-DEGREE-Java-2024-PROJECT/RPG-COLLEGE-DEGREE
    ```
 
 3. **Compile the Java files**
@@ -123,6 +129,11 @@ Navigate the university map, enter available locations, and progress by defeatin
    ```bash
    java Main
    ```
+
+> **Windows users:** In Command Prompt, use backslashes for the path:
+> ```bat
+> cd RPG-COLLEGE-DEGREE-Java-2024-PROJECT\RPG-COLLEGE-DEGREE
+> ```
 
 > **Note:** Adjust the compile and run commands to match your project's actual file structure and main class.
 
