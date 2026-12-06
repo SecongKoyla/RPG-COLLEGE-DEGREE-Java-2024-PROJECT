@@ -120,9 +120,9 @@ Navigate the university map, enter available locations, and progress by defeatin
    cd RPG-COLLEGE-DEGREE-Java-2024-PROJECT/RPG-COLLEGE-DEGREE
    ```
 
-3. **Compile the Java files**
+3. **Compile the game**
    ```bash
-   javac *.java
+   javac Main.java
    ```
 
 4. **Run the game**
@@ -130,10 +130,20 @@ Navigate the university map, enter available locations, and progress by defeatin
    java Main
    ```
 
-> **Windows users:** In Command Prompt, use backslashes for the path:
+> **Windows users:** use backslashes when navigating:
 > ```bat
 > cd RPG-COLLEGE-DEGREE-Java-2024-PROJECT\RPG-COLLEGE-DEGREE
 > ```
+
+### Project Structure
+
+```
+RPG-COLLEGE-DEGREE/
+├── Main.java      # Game entry point
+├── models/        # Characters, enemies, and game data
+├── scenes/        # Game screens and stages
+└── util/          # Helper classes
+```
 
 > **Note:** Adjust the compile and run commands to match your project's actual file structure and main class.
 
