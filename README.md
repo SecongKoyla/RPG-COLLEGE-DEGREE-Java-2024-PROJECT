@@ -106,12 +106,12 @@ Navigate the university map, enter available locations, and progress by defeatin
 
 1. **Clone the repository**
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/SecongKoyla/RPG-COLLEGE-DEGREE-Java-2024-PROJECT.git
    ```
 
 2. **Navigate to the project folder**
    ```bash
-   cd YOUR_PROJECT_DIRECTORY
+   cd https://github.com/SecongKoyla/RPG-COLLEGE-DEGREE-Java-2024-PROJECT.git
    ```
 
 3. **Compile the Java files**
