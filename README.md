@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/01-title-screen.png" alt="Academic Quest Title Screen" width="700">
+  <img src="Screenshots/Title%20Screen.png" alt="Academic Quest Title Screen" width="700">
 </p>
 
 ---
@@ -54,61 +54,51 @@ Explore a university-themed map, pick your academic class, fight turn-based batt
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="screenshots/01-title-screen.png" alt="Title Screen"><br>
+      <img src="Screenshots/Title%20Screen.png" alt="Title Screen"><br>
       <sub><b>Title Screen</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="screenshots/02-class-selection.png" alt="Class Selection"><br>
+      <img src="Screenshots/Enter%20name.png" alt="Enter Name"><br>
+      <sub><b>Enter Your Name</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Screenshots/Class%20Selection.png" alt="Class Selection"><br>
       <sub><b>Choose Your Class</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
-      <img src="screenshots/03-university-map.png" alt="University Map"><br>
+      <img src="Screenshots/University%20map.png" alt="University Map"><br>
       <sub><b>University Map</b></sub>
     </td>
-    <td align="center" width="50%">
-      <img src="screenshots/04-map-exploration.png" alt="Map Exploration"><br>
-      <sub><b>Exploring Locations</b></sub>
-    </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="screenshots/05-battle-start.png" alt="Battle Start"><br>
+      <img src="Screenshots/Battle%20Begins.png" alt="Battle Begins"><br>
       <sub><b>Battle Begins</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="screenshots/06-combat-menu.png" alt="Combat Menu"><br>
-      <sub><b>Turn-Based Combat Menu</b></sub>
+      <img src="Screenshots/Fight%201.png" alt="Fight 1"><br>
+      <sub><b>Turn-Based Combat</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="screenshots/07-special-ability.png" alt="Special Ability"><br>
-      <sub><b>Special Abilities</b></sub>
+      <img src="Screenshots/Fight%202.png" alt="Fight 2"><br>
+      <sub><b>Attacks & Abilities</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="screenshots/08-shop.png" alt="Shop System"><br>
+      <img src="Screenshots/Fight%203.png" alt="Fight 3"><br>
+      <sub><b>Intense Battles</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Screenshots/Shop.png" alt="Shop"><br>
       <sub><b>Shop System</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
-      <img src="screenshots/09-level-up.png" alt="Level Up"><br>
-      <sub><b>Level Up & Upgrades</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="screenshots/10-prelim-boss.png" alt="Prelim Boss"><br>
-      <sub><b>Prelim Boss: Gatekeeper of Uncertainty</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="screenshots/11-final-boss.png" alt="Final Boss"><br>
-      <sub><b>Final Boss: Overlord of Obligation</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="screenshots/12-victory.png" alt="Victory Screen"><br>
+      <img src="Screenshots/Victory.png" alt="Victory"><br>
       <sub><b>Victory Screen</b></sub>
     </td>
   </tr>
@@ -210,7 +200,7 @@ Navigate the university map, enter available locations, and progress by defeatin
 ```
 RPG-COLLEGE-DEGREE-Java-2024-PROJECT/
 ├── README.md
-├── screenshots/            # Images used in this README
+├── Screenshots/            # Images used in this README
 └── RPG-COLLEGE-DEGREE/
     ├── Main.java           # Game entry point
     ├── models/             # Characters, enemies, and game data
