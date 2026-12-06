@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" alt="Status">
 </p>
 
+<p align="center">
+  <img src="screenshots/01-title-screen.png" alt="Academic Quest Title Screen" width="700">
+</p>
+
 ---
 
 ## 📖 About
@@ -24,11 +28,13 @@ Explore a university-themed map, pick your academic class, fight turn-based batt
 ## 📑 Table of Contents
 
 - [Features](#-features)
+- [Screenshots](#-screenshots)
 - [Character Classes](#-character-classes)
 - [Enemies & Bosses](#-enemies--boss-progression)
 - [Controls](#-controls)
 - [Technologies & Concepts](#-technologies--concepts)
-- [Getting Started](#-getting-started)
+- [Installation](#-installation)
+- [Project Structure](#-project-structure)
 - [Project Members](#-project-members)
 
 ## ✨ Features
@@ -42,6 +48,71 @@ Explore a university-themed map, pick your academic class, fight turn-based batt
 | 🛒 | **Shop System** | Buy special abilities and powerful attacks. |
 | 🔒 | **Progressive Unlocking** | Clear stages to unlock new areas and advance the story. |
 | 🎲 | **Randomized Battle Events** | Random damage values, enemy attacks, and dynamic combat messages. |
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/01-title-screen.png" alt="Title Screen"><br>
+      <sub><b>Title Screen</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/02-class-selection.png" alt="Class Selection"><br>
+      <sub><b>Choose Your Class</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/03-university-map.png" alt="University Map"><br>
+      <sub><b>University Map</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/04-map-exploration.png" alt="Map Exploration"><br>
+      <sub><b>Exploring Locations</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/05-battle-start.png" alt="Battle Start"><br>
+      <sub><b>Battle Begins</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/06-combat-menu.png" alt="Combat Menu"><br>
+      <sub><b>Turn-Based Combat Menu</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/07-special-ability.png" alt="Special Ability"><br>
+      <sub><b>Special Abilities</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/08-shop.png" alt="Shop System"><br>
+      <sub><b>Shop System</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/09-level-up.png" alt="Level Up"><br>
+      <sub><b>Level Up & Upgrades</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/10-prelim-boss.png" alt="Prelim Boss"><br>
+      <sub><b>Prelim Boss: Gatekeeper of Uncertainty</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/11-final-boss.png" alt="Final Boss"><br>
+      <sub><b>Final Boss: Overlord of Obligation</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/12-victory.png" alt="Victory Screen"><br>
+      <sub><b>Victory Screen</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## 🧑‍🎓 Character Classes
 
@@ -96,12 +167,6 @@ Navigate the university map, enter available locations, and progress by defeatin
   - Conditional Statements and Loops
   - Randomization
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- [Java Development Kit (JDK)](https://www.oracle.com/java/technologies/downloads/) installed on your machine
-
 ## 🚀 Installation
 
 ### Prerequisites
@@ -135,17 +200,23 @@ Navigate the university map, enter available locations, and progress by defeatin
 > cd RPG-COLLEGE-DEGREE-Java-2024-PROJECT\RPG-COLLEGE-DEGREE
 > ```
 
-### Project Structure
+> **Troubleshooting:** If `javac Main.java` reports missing classes, compile everything explicitly:
+> ```bash
+> javac Main.java models/*.java scenes/*.java util/*.java
+> ```
+
+## 📂 Project Structure
 
 ```
-RPG-COLLEGE-DEGREE/
-├── Main.java      # Game entry point
-├── models/        # Characters, enemies, and game data
-├── scenes/        # Game screens and stages
-└── util/          # Helper classes
+RPG-COLLEGE-DEGREE-Java-2024-PROJECT/
+├── README.md
+├── screenshots/            # Images used in this README
+└── RPG-COLLEGE-DEGREE/
+    ├── Main.java           # Game entry point
+    ├── models/             # Characters, enemies, and game data
+    ├── scenes/             # Game screens and stages
+    └── util/               # Helper classes
 ```
-
-> **Note:** Adjust the compile and run commands to match your project's actual file structure and main class.
 
 ## 👥 Project Members
 
