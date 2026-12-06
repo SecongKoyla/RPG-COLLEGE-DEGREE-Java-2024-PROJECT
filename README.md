@@ -1,98 +1,146 @@
-🎮 Academic Quest
-A Java-Based Terminal RPG | Object-Oriented Programming 1
-Defeat procrastination. Overcome pressure. Survive the semester.
+<h1 align="center">🎮 Academic Quest</h1>
 
-Academic Quest is a terminal-based Role-Playing Game (RPG) developed using Java for our Object-Oriented Programming 1 course. Inspired by the struggles of university life, the game transforms academic challenges such as procrastination, peer pressure, deadlines, and examinations into enemies that players must defeat throughout their journey.
+<p align="center">
+  <b>A Java-Based Terminal RPG</b> · Object-Oriented Programming 1
+  <br>
+  <i>Defeat procrastination. Overcome pressure. Survive the semester.</i>
+</p>
 
-Explore a university-themed map, choose your academic character class, engage in turn-based battles, unlock powerful abilities, and level up as you progress toward the ultimate challenge: defeating the Overlord of Obligation.
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Genre-Terminal%20RPG-blueviolet?style=for-the-badge" alt="Terminal RPG">
+  <img src="https://img.shields.io/badge/Course-OOP%201-blue?style=for-the-badge" alt="OOP 1">
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" alt="Status">
+</p>
 
-✨ Features
-🗺️ Interactive University Map – Explore different locations using W, A, S, and D movement controls.
-⚔️ Turn-Based Combat – Battle enemies using class-specific attacks and abilities.
-🎓 Three Character Classes – Choose between BS Information Technology, BS Nursing, and BS Criminology.
-📈 Leveling & Upgrades – Gain levels, improve character stats, and select upgrades after defeating enemies.
-🛒 Shop System – Access exclusive special abilities and powerful attacks.
-🔒 Progressive Level Unlocking – Complete stages to unlock new areas and advance through the game.
-🎲 Randomized Battle Events – Experience random damage values, enemy attacks, and dynamic combat messages.
-🧑‍🎓 Character Classes
+---
 
-Each class has its own unique combat style, abilities, and resource requirements.
+## 📖 About
 
-Character Class	Combat Style	Specialty
-💻 BS-IT	Technical & Offensive	Programming-inspired attacks and mana-based abilities
-🩺 BS Nursing	Healing & Balanced	Health restoration and medical-themed attacks
-🔍 BS Criminology	Aggressive & High-Damage	Investigation-inspired attacks and powerful abilities
+**Academic Quest** is a terminal-based role-playing game built in Java for our **Object-Oriented Programming 1** course. Inspired by the struggles of university life, it turns procrastination, peer pressure, deadlines, and exams into enemies you must defeat.
 
-Special abilities can be accessed through the in-game shop, giving players additional options during combat.
+Explore a university-themed map, pick your academic class, fight turn-based battles, unlock powerful abilities, and level up on your way to the final showdown with the **Overlord of Obligation**.
 
-👹 Enemies & Boss Progression
+## 📑 Table of Contents
 
-Face nine enemies inspired by the challenges and pressures of student life.
+- [Features](#-features)
+- [Character Classes](#-character-classes)
+- [Enemies & Bosses](#-enemies--boss-progression)
+- [Controls](#-controls)
+- [Technologies & Concepts](#-technologies--concepts)
+- [Getting Started](#-getting-started)
+- [Project Members](#-project-members)
 
-#	Enemy	Classification
-1	Procrastination Goblin	Minion
-2	Peer Pressure Witch	Minion
-3	Gatekeeper of Uncertainty	PRELIM BOSS
-4	The Deadline Thing	Minion
-5	Sleepless Banshee	Minion
-6	Harbinger of Haste	PREFINAL BOSS
-7	Exam Spectre	Minion
-8	Burnout Cerberus	Minion
-9	Overlord of Obligation	FINAL BOSS
+## ✨ Features
 
-Every enemy features unique attacks, humorous dialogue, and battle descriptions based on familiar academic struggles.
+| | Feature | Description |
+|---|---|---|
+| 🗺️ | **Interactive University Map** | Explore locations with `W`, `A`, `S`, `D` movement. |
+| ⚔️ | **Turn-Based Combat** | Fight enemies with class-specific attacks and abilities. |
+| 🎓 | **Three Character Classes** | Play as BS Information Technology, BS Nursing, or BS Criminology. |
+| 📈 | **Leveling & Upgrades** | Gain levels, boost your stats, and choose upgrades after each victory. |
+| 🛒 | **Shop System** | Buy special abilities and powerful attacks. |
+| 🔒 | **Progressive Unlocking** | Clear stages to unlock new areas and advance the story. |
+| 🎲 | **Randomized Battle Events** | Random damage values, enemy attacks, and dynamic combat messages. |
 
-🎮 Controls
-Key	Action
-W	Move Up
-A	Move Left
-S	Move Down
-D	Move Right
+## 🧑‍🎓 Character Classes
 
-Navigate the university map, enter available locations, and progress through the stages as you defeat enemies and unlock new areas.
+Each class has its own combat style, abilities, and resource requirements.
 
-🛠️ Technologies & Concepts
-Language: Java
-Course: Object-Oriented Programming 1 (OOP1)
-Concepts: Classes and Objects, Encapsulation, Inheritance, Polymorphism (where implemented), Methods, Conditional Statements, Loops, and Randomization.
-Interface: Interactive Terminal-Based Gameplay
-🚀 Getting Started
+| Class | Combat Style | Specialty |
+|---|---|---|
+| 💻 **BS Information Technology** | Technical & Offensive | Programming-inspired attacks and mana-based abilities |
+| 🩺 **BS Nursing** | Healing & Balanced | Health restoration and medical-themed attacks |
+| 🔍 **BS Criminology** | Aggressive & High-Damage | Investigation-inspired attacks and powerful abilities |
 
-Prerequisites: Java Development Kit (JDK) installed on your machine.
+> 💡 Special abilities can be purchased in the in-game shop, giving you more options in combat.
 
-Clone the repository:
-bash
-git clone YOUR_REPOSITORY_URL
+## 👹 Enemies & Boss Progression
 
-Navigate to the project folder:
-bash
-cd YOUR_PROJECT_DIRECTORY
+Face **nine enemies** drawn from the pressures of student life. Each has unique attacks, humorous dialogue, and battle descriptions based on familiar academic struggles.
 
-Compile the Java files:
-bash
-javac *.java
+| # | Enemy | Type |
+|:-:|---|---|
+| 1 | Procrastination Goblin | Minion |
+| 2 | Peer Pressure Witch | Minion |
+| 3 | **Gatekeeper of Uncertainty** | 🔥 **PRELIM BOSS** |
+| 4 | The Deadline Thing | Minion |
+| 5 | Sleepless Banshee | Minion |
+| 6 | **Harbinger of Haste** | 🔥 **PREFINAL BOSS** |
+| 7 | Exam Spectre | Minion |
+| 8 | Burnout Cerberus | Minion |
+| 9 | **Overlord of Obligation** | 👑 **FINAL BOSS** |
 
-Run the game:
-bash
-java Main
+## 🎮 Controls
 
+| Key | Action |
+|:-:|---|
+| `W` | Move Up |
+| `A` | Move Left |
+| `S` | Move Down |
+| `D` | Move Right |
 
-Note: Adjust the compilation and execution commands based on the project's actual file structure and main class.
+Navigate the university map, enter available locations, and progress by defeating enemies and unlocking new areas.
 
-👥 Project Members
+## 🛠️ Technologies & Concepts
+
+- **Language:** Java
+- **Course:** Object-Oriented Programming 1 (OOP 1)
+- **Interface:** Interactive terminal-based gameplay
+- **OOP Concepts Applied:**
+  - Classes and Objects
+  - Encapsulation
+  - Inheritance
+  - Polymorphism
+  - Methods
+  - Conditional Statements and Loops
+  - Randomization
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Java Development Kit (JDK)](https://www.oracle.com/java/technologies/downloads/) installed on your machine
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. **Navigate to the project folder**
+   ```bash
+   cd YOUR_PROJECT_DIRECTORY
+   ```
+
+3. **Compile the Java files**
+   ```bash
+   javac *.java
+   ```
+
+4. **Run the game**
+   ```bash
+   java Main
+   ```
+
+> **Note:** Adjust the compile and run commands to match your project's actual file structure and main class.
+
+## 👥 Project Members
 
 Developed as a collaborative academic project for Object-Oriented Programming 1.
 
-Member
-Marc Benn Secong
-Isaac Raphael Cortes
-Gave Hontiveros
-Sharaine Allyson Salutan
+| Member |
+|---|
+| Marc Benn Secong |
+| Isaac Raphael Cortes |
+| Gave Hontiveros |
+| Sharaine Allyson Salutan |
+
+---
 
 <p align="center">
-
-🎮 Academic Quest
-
-Every semester has its monsters. Are you ready to defeat yours?
-
+  <b>🎮 Academic Quest</b>
+  <br>
+  <i>Every semester has its monsters. Are you ready to defeat yours?</i>
 </p>
